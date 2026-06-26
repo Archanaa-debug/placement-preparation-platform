@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Progress Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>
+📊 Placement Progress
+</h1>
+
+<p>
+Track your preparation progress
+</p>
+
+</header>
+
+
+<div class="register-container">
+
+<div class="card">
+
+<h2 id="topics">
+
+Completed Topics:
+0
+
+</h2>
+
+<br>
+
+<h2 id="tests">
+
+Tests Attempted:
+0
+
+</h2>
+
+<br>
+
+<h2 id="score">
+
+Latest Score:
+0
+
+</h2>
+
+</div>
+
+<br>
+
+
+<button onclick="loadProgress()">
+
+Refresh Progress
+
+</button>
+
+<br><br>
+
+
+<button onclick="window.location.href='index.html'">
+
+⬅ Back to Home
+
+</button>
+
+</div>
+
+
+<script src="script.js"></script>
+
+<script>
+
+window.onload=function(){
+
+loadProgress();
+
+};
+
+</script>
+
+</body>
+
+</html>

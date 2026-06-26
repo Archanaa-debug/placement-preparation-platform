@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Study Reminder</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>
+⏰ Study Reminder
+</h1>
+
+<p>
+Save your study tasks and reminders
+</p>
+
+</header>
+
+
+<div class="register-container">
+
+<input
+type="text"
+id="task"
+placeholder="Enter reminder">
+
+<br><br>
+
+
+<button
+onclick="saveReminder()">
+
+Save Reminder
+
+</button>
+
+<br><br>
+
+
+<div
+id="display"
+class="card">
+
+No reminder saved
+
+</div>
+
+<br>
+
+
+<button onclick="window.location.href='index.html'">
+
+⬅ Back to Home
+
+</button>
+
+</div>
+
+
+<script src="script.js"></script>
+
+<script>
+
+window.onload=function(){
+
+showReminder();
+
+};
+
+</script>
+
+</body>
+
+</html>

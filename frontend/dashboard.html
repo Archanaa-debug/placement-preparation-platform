@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Student Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>
+📊 Placement Preparation Dashboard
+</h1>
+
+<p>
+View • Edit • Delete Student Records
+</p>
+
+</header>
+
+
+<div class="dashboard-container">
+
+<button onclick="loadStudents()">
+Load Students
+</button>
+
+<br><br>
+
+<div id="studentList">
+
+</div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+<script>
+
+/* Auto load when page opens */
+
+window.onload=function(){
+
+loadStudents();
+
+};
+
+</script>
+
+</body>
+
+</html>
